@@ -28,6 +28,17 @@ The objective of this project was to transform raw sales data into actionable bu
 
 ### Rossmann Store Sales Dataset
 
+
+The dataset used in this project exceeds GitHub's recommended file size limits and is therefore not included in this repository.
+
+Dataset source:
+https://www.kaggle.com/competitions/rossmann-store-sales
+
+To reproduce the analysis:
+
+1. Download train.csv and store.csv from Kaggle.
+2. Place the files in the data/ directory.
+3. Run the notebook.
 The dataset contains daily sales information for Rossmann stores between 2013 and 2015.
 
 ### Dataset Characteristics
